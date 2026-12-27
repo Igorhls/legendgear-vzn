@@ -1,137 +1,136 @@
 # LegendGear VZN
 
-Port não oficial do LegendGear 1 e 2, de NMcCoy, para **NeoForge 1.21.1** (Java 21), com conteúdo novo.
+An unofficial port of NMcCoy's LegendGear 1 and 2 to **NeoForge 1.21.1** (Java 21), with new content.
 
-*In English: an unofficial NeoForge 1.21.1 port of NMcCoy's LegendGear, with new content. Features are listed in
-[curseforge/description.md](curseforge/description.md) and changes in [CHANGELOG.md](CHANGELOG.md).*
+Changes in each version are listed in [CHANGELOG.md](CHANGELOG.md).
 
-![Estrela cadente](docs/falling-star.png)
+![Falling star](docs/falling-star.png)
 
-## O que tem no mod
+## What's in the mod
 
-- **Estrelas:** caem à noite perto de quem está a céu aberto. Rendem poeira, pedaços e pedra estelar, com versões infundidas.
-- **Prêmios:** fragmentos de esmeralda e corações caem de monstros e do mato.
-- **Bombas:** bolsa de bombas, flor-bomba, flechas com bomba (agache ao atirar).
-- **Ferramentas:** bumerangues, gancho retrátil, aljava, espelho mágico, bracelete do titã, asas de Ícaro, estrepes, pó mágico, flauta de junco.
-- **Medalhões e amuletos** de terra, vento e fogo. Um medalhão carregado também encanta uma espada.
-- **Blocos:** arbusto místico, jarro de barro, pedestal de espada, tocha estelar (trilhos), feixe celeste, cadeados e chaves, altar estelar, azurita.
-- **Magia do LegendGear 2:** orbes, cajados, vidro estelar, aço estelar e catalisador dimensional.
-- **Doces:** cubo de açúcar, pirulitos e chocolate ao leite.
+- **Stars** fall at night near players under the open sky. They give stardust, star pieces and starstone, all with infused versions.
+- **Pickups:** emerald shards and recovery hearts drop from monsters and grass.
+- **Bombs:** bomb bag, bomb flowers and bomb arrows (sneak while shooting).
+- **Tools:** boomerangs, hookshot, quiver, magic mirror, titan band, Icarus wings, caltrops, magic powder and reed pipes.
+- **Medallions and amulets** of earth, wind and fire. A charged medallion can also enchant a sword.
+- **Blocks:** mystic shrub, clay jar, sword pedestal, starbeam torch (rails), skybeam, locks and keys, star altar and azurite.
+- **LegendGear 2 magic:** orbs, staves, starglass, starsteel and the dimensional catalyst.
+- **Sweets:** sugar cube, rock candy and milk chocolate.
 
-No criativo, use a poeira estelar em um bloco para chamar uma estrela.
+In creative mode, use stardust on a block to call down a star.
 
-## Santuários
+## Sanctums
 
-![Ruína de um santuário](docs/sanctum-ruin.png)
+![Ruin above a sanctum](docs/sanctum-ruin.png)
 
-Masmorras subterrâneas. Na superfície há uma ruína com um feixe de luz que se vê de longe; a escada desce até o salão.
+Sanctums are underground dungeons. A ruin on the surface shines a beam of light you can see from far away, and its stairs lead down to the hall.
 
-| Sala | O que fazer | O que rende |
+| Room | What to do | Reward |
 | --- | --- | --- |
-| Arena | Vencer os monstros do gerador | Chave de ferro |
-| Arsenal (cadeado de ferro) | Abrir o baú | Gancho e bombas |
-| Abismo | Atravessar com o gancho | Chave de diamante |
-| Sala secreta | Achar a parede frágil e explodir uma bomba encostada nela | Medalhão ou amuleto |
-| Cofre | Vencer o guardião | Chave de ouro |
+| Arena | Defeat the monsters from the spawner | Iron key |
+| Armory (iron lock) | Open the chest | Hookshot and bombs |
+| Chasm | Cross it with the hookshot | Diamond key |
+| Secret room | Find the fragile wall and set off a bomb against it | Medallion or amulet |
+| Vault | Defeat the Sanctum Guardian | Gold key |
 
-As duas jaulas do cofre são inquebráveis: a de ouro guarda o tesouro e a de diamante guarda a Lâmina do Santuário.
-Os geradores voltam a dar a chave depois de 30 minutos, então perder uma chave de ferro ou de ouro não tranca a masmorra.
+The two cages in the vault are unbreakable: the gold one holds the treasure and the diamond one holds the Sanctum Blade.
+Spawners give their key again after 30 minutes, so losing an iron or gold key does not lock you out of the dungeon.
 
-Para achar uma: `/locate structure legendgear:sanctum`. A raridade fica em `data/legendgear/worldgen/structure_set/sanctums.json`
-e os tesouros em `data/legendgear/loot_table/sanctum`; um datapack pode trocar os dois.
+To find one, use `/locate structure legendgear:sanctum`. Rarity is set in `data/legendgear/worldgen/structure_set/sanctums.json`
+and treasure in `data/legendgear/loot_table/sanctum`. A datapack can replace both.
 
-## Campo Estelar
+## Star Field
 
-![Campo Estelar](docs/star-field.png)
+![Star Field](docs/star-field.png)
 
-Bioma de campos verde-azulados com crateras, areia estrelada e muitos arbustos místicos. À noite, as estrelas caem cerca de três
-vezes mais rápido. Ele toma o lugar de parte das planícies e **precisa do TerraBlender** para nascer.
+A biome of teal meadows with craters, starry sand and plenty of mystic shrubs. At night, stars fall about three times as often.
+It replaces some of the plains and **needs TerraBlender** to generate.
 
-Para achar um: `/locate biome legendgear:star_field`. Outros biomas podem ganhar mais estrelas pela tag `legendgear:frequent_starfall`.
+To find one, use `/locate biome legendgear:star_field`. The `legendgear:frequent_starfall` tag gives other biomes more stars too.
 
-## Corações e vigor
+## Hearts and stamina
 
-Vença o Guardião de um santuário para ganhar uma **Luz do Santuário** por jogador, e escolha o que fazer com ela:
+Defeating a Sanctum Guardian gives each player a **Sanctum Light**. Choose what to craft with it:
 
-| Item | Receita, em qualquer ordem | Efeito permanente |
+| Item | Recipe, in any order | Permanent effect |
 | --- | --- | --- |
-| Recipiente de Coração | Luz, pedaço de estrela, fatia de melancia reluzente | Mais um coração, até 10 |
-| Recipiente de Vigor | Luz, pedaço de estrela, cenoura dourada | Mais um quinto de roda, até 10 |
+| Heart Container | Sanctum Light, star piece, glistering melon slice | One more heart, up to 10 |
+| Stamina Vessel | Sanctum Light, star piece, golden carrot | One more fifth of a stamina wheel, up to 10 |
 
-As asas de Ícaro gastam vigor: aperte o pulo no ar para bater as asas e segure para planar. O ar quente sobre fogueiras,
-fogo, lava e magma faz você subir.
+Icarus wings use stamina: press jump in midair to flap and hold it to glide. Hot air above campfires, fire, lava and magma
+lifts you.
 
-![Planando com as asas de Ícaro](docs/glide.png)
+![Gliding on Icarus wings](docs/glide.png)
 
-Com `sprintingUsesStamina` ligado, correr também gasta.
+With `sprintingUsesStamina` turned on, sprinting uses stamina too.
 
-## Roda de equipamentos
+## Gear wheel
 
-![Roda de equipamentos](docs/gear-wheel.png)
+![Gear wheel](docs/gear-wheel.png)
 
-| Tecla | O que faz |
+| Key | What it does |
 | --- | --- |
-| R (segurar e soltar) | Escolhe a flecha da aljava, ou o item rápido: bomba ou medalhão carregado |
-| B | Arremessa o item rápido |
+| R (hold and release) | Chooses an arrow from the quiver, or the quick item: a bomb or a charged medallion |
+| B | Throws the quick item |
 
-A aljava guarda até 8 tipos de flecha. As teclas podem ser trocadas em Opções > Controles.
+The quiver holds up to 8 kinds of arrow. You can change the keys in Options > Controls.
 
-## Configurações
+## Settings
 
-Em Mods > LegendGear VZN > Config, ou nos arquivos `legendgear-server.toml` (por mundo) e `legendgear-client.toml`:
+Go to Mods > LegendGear VZN > Config, or edit `legendgear-server.toml` (per world) and `legendgear-client.toml`:
 
-| Opção | Para quê |
+| Option | What it does |
 | --- | --- |
-| `heartDropRate`, `emeraldDropRate` | Multiplicam os corações e as esmeraldas (0 desliga, 2 dobra) |
-| `starChargeCost`, `starFieldChargeRate` | Tempo entre estrelas e velocidade no Campo Estelar |
-| `enableQuiver` | Em `legendgear-startup.toml`: desligue se outro mod já traz uma aljava |
-| `maxHeartContainers`, `maxStaminaVessels` | Quantos recipientes cada jogador pode usar |
-| `glideStaminaCost` | Vigor gasto por tick ao planar |
-| `sprintingUsesStamina` | Ligue para que correr canse |
-| `prismaticXp` | Desligue para voltar à textura normal da experiência |
+| `heartDropRate`, `emeraldDropRate` | Multiply heart and emerald drops (0 turns them off, 2 doubles them) |
+| `starChargeCost`, `starFieldChargeRate` | Time between stars, and how much faster they come in the Star Field |
+| `enableQuiver` | In `legendgear-startup.toml`: turn it off if another mod already adds a quiver |
+| `maxHeartContainers`, `maxStaminaVessels` | How many of each a player can use |
+| `glideStaminaCost` | Stamina used per tick while gliding |
+| `sprintingUsesStamina` | Turn it on to make sprinting use stamina |
+| `prismaticXp` | Turn it off to go back to the normal experience orb texture |
 
-## Compatibilidade
+## Compatibility
 
-Curios, JEI, Jade e TerraBlender são opcionais: o mod funciona sem eles.
+Curios, JEI, Jade and TerraBlender are optional: the mod works without them.
 
-| Slot do Curios | Itens |
+| Curios slot | Items |
 | --- | --- |
-| Colar | Amuletos |
-| Costas | Aljava, asas de Ícaro |
-| Cinto | Bolsa de bombas |
-| Bracelete | Bracelete do titã |
-| Amuleto (charm) | Pena de fênix |
+| Necklace | Amulets |
+| Back | Quiver, Icarus wings |
+| Belt | Bomb bag |
+| Bracelet | Titan band |
+| Charm | Phoenix feather |
 
-Os itens usados nesses slots aparecem no corpo do personagem.
+Items worn in these slots are visible on your character.
 
-O JEI mostra as receitas, a infusão, as trocas do pó mágico e a descrição dos itens.
+JEI shows recipes, infusion, magic powder conversions and item descriptions.
 
-O Jade mostra a chave que cada cadeado pede, a espada do pedestal, o estágio dos arbustos e das flores-bomba e o que você guardou
-nos jarros. Os jarros das masmorras continuam sendo surpresa.
+Jade shows the key each lock needs, the sword on a pedestal, the growth stage of shrubs and bomb flowers, and what you stored in
+clay jars. Jars found in dungeons stay a surprise.
 
-Outros mods e datapacks podem mudar as trocas do pó mágico (`data_maps/block/magic_powder.json`), o que as bombas quebram,
-onde o gancho prende e onde os arbustos nascem (tags em `data/legendgear/tags`).
+Other mods and datapacks can change the magic powder conversions (`data_maps/block/magic_powder.json`), what bombs break,
+where the hookshot latches and where shrubs grow (tags in `data/legendgear/tags`).
 
-## Comandos
+## Development
 
-| Comando | Para quê |
+| Command | What it does |
 | --- | --- |
-| `./gradlew runClient` | Abrir o jogo com o mod, o Curios, o JEI, o Jade e o TerraBlender |
-| `./gradlew runGameTestServer` | Rodar os testes dentro do jogo |
-| `./gradlew build` | Gerar o jar em `build/libs` |
+| `./gradlew runClient` | Opens the game with the mod, Curios, JEI, Jade and TerraBlender |
+| `./gradlew runGameTestServer` | Runs the in-game tests |
+| `./gradlew build` | Builds the jar in `build/libs` |
 
-## Roteiro
+## Roadmap
 
-1. ~~Portar o LegendGear 1 e 2 para a 1.21.1~~
-2. ~~Masmorras com cadeados e chaves~~
-3. ~~Bioma Campo Estelar e equipamentos visíveis~~
-4. ~~Roda de equipamentos e aljava com vários tipos de flecha~~
-5. ~~Recipientes de coração e vigor~~
-6. ~~Planador e correntes de ar quente~~
-7. Ajustar o balanceamento jogando
-8. Identidade própria: texturas e itens novos
-9. Migração para 26.1.2
+1. ~~Port LegendGear 1 and 2 to 1.21.1~~
+2. ~~Dungeons with locks and keys~~
+3. ~~Star Field biome and visible gear~~
+4. ~~Gear wheel and a quiver for several kinds of arrow~~
+5. ~~Heart containers and stamina vessels~~
+6. ~~Gliding and hot air currents~~
+7. Tune the balance through play
+8. An identity of its own: new textures and items
+9. Move to 26.1.2
 
-## Licença
+## License
 
-CC BY-NC-SA 4.0, a mesma do original. Veja [CREDITS.md](CREDITS.md).
+CC BY-NC-SA 4.0, the same as the original. See [CREDITS.md](CREDITS.md).
