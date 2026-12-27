@@ -17,7 +17,8 @@ This port, as an adaptation, is released under the same license. See `LICENSE`.
 - Code rewritten for Minecraft 1.21.1 and NeoForge.
 - Textures and sounds renamed, and some cut out of the original sprite sheets; those pixels and the audio
   are unmodified.
-- New textures made for this port: worn gear, sanctum light, heart container, stamina vessel and the logo.
+- New textures made for this port: worn gear, sanctum light, heart container, stamina vessel, the Hobbled
+  effect icon and the logo.
 - New content: sanctums, the star field biome, the gear wheel, a quiver for several kinds of arrow, heart containers,
   stamina and gliding.
 - Block and item models written anew.

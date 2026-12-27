@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.3 for Minecraft 1.21.1 (NeoForge)
+
+- Fixed: the Hobbled effect, from caltrops and ice magic, had no icon.
+- Fixed: the magic mirror looked like a stack of squashed mirrors while in use. It is now animated.
+
+### Em português
+
+- Corrigido: o efeito Mancando, das estrepes e da magia de gelo, não tinha ícone.
+- Corrigido: o espelho mágico parecia uma pilha de espelhos espremidos durante o uso. Agora ele é animado.
+
 ## 0.7.2 for Minecraft 1.21.1 (NeoForge)
 
 - Fixed: a sword taken from a sword pedestal still appeared on it. It was only an image, so no sword was duplicated.

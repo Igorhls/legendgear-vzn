@@ -314,6 +314,39 @@ public final class GearTests {
     }
 
     @GameTest(template = FLOOR)
+    public static void everyEffectHasAnIcon(GameTestHelper helper) {
+        for (var effect : ModEffects.EFFECTS.getEntries()) {
+            String icon = "/assets/legendgear/textures/mob_effect/" + effect.getId().getPath() + ".png";
+            helper.assertTrue(ModEffects.class.getResource(icon) != null, "missing " + icon);
+        }
+        helper.succeed();
+    }
+
+    /** Without its animation file, a strip of frames is squashed into a single picture. */
+    @GameTest(template = FLOOR)
+    public static void frameStripsAreAnimated(GameTestHelper helper) throws java.io.IOException {
+        var textures = net.neoforged.fml.ModList.get().getModFileById("legendgear").getFile()
+                .findResource("assets", "legendgear", "textures");
+        int strips = 0;
+        for (String folder : List.of("block", "item")) {
+            try (var files = java.nio.file.Files.list(textures.resolve(folder))) {
+                for (var file : files.filter(path -> path.toString().endsWith(".png")).toList()) {
+                    try (var in = java.nio.file.Files.newInputStream(file)) {
+                        var image = javax.imageio.ImageIO.read(in);
+                        if (image.getHeight() != image.getWidth()) {
+                            strips++;
+                            helper.assertTrue(java.nio.file.Files.exists(
+                                    file.resolveSibling(file.getFileName() + ".mcmeta")), "not animated: " + file);
+                        }
+                    }
+                }
+            }
+        }
+        helper.assertTrue(strips > 0, "should find the animated textures");
+        helper.succeed();
+    }
+
+    @GameTest(template = FLOOR)
     public static void sugarCubeDissolvesInWater(GameTestHelper helper) {
         helper.setBlock(CENTER, ModBlocks.SUGAR_CUBE.get());
         helper.setBlock(CENTER.east(), Blocks.WATER);
