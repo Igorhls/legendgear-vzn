@@ -20,6 +20,10 @@ Falling stars, underground sanctums, a hookshot, bombs and wings to glide on. Le
 - **Medallions, amulets, orbs and staves** of earth, wind, fire and ice.
 - Worn gear is **visible on your character** with Curios.
 
+## New art, old art
+
+Items, blocks and worn gear are painted in the style of current Minecraft. Prefer the original look? Turn on **LegendGear Legacy Art** in Options > Resource Packs. It comes with the mod.
+
 ## Optional mods
 
 Everything works without them:
@@ -40,4 +44,4 @@ Everything works without them:
 
 ## Credits and license
 
-NMcCoy created LegendGear and LegendGear 2, and xJon preserved the source. This port is not affiliated with or endorsed by NMcCoy. Like the original, it is licensed under CC BY-NC-SA 4.0.
+NMcCoy created LegendGear and LegendGear 2, and xJon preserved the source. Much of the new art is painted from templates by Ridanisaurus (Emendatus Enigmatica, MIT) and Malcolm Riley (unused-textures, CC BY 4.0). This port is not affiliated with or endorsed by any of them. Like the original, it is licensed under CC BY-NC-SA 4.0.

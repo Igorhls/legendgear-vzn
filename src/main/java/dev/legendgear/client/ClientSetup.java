@@ -11,7 +11,11 @@ import net.minecraft.client.renderer.entity.NoopRenderer;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.minecraft.client.renderer.entity.player.PlayerRenderer;
 import net.minecraft.client.renderer.item.ItemProperties;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.packs.PackType;
+import net.minecraft.server.packs.repository.Pack;
+import net.minecraft.server.packs.repository.PackSource;
 import net.minecraft.world.entity.EntityType;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
@@ -27,6 +31,7 @@ import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 import net.neoforged.neoforge.client.gui.VanillaGuiLayers;
+import net.neoforged.neoforge.event.AddPackFindersEvent;
 
 @Mod(value = LegendGear.MOD_ID, dist = Dist.CLIENT)
 public final class ClientSetup {
@@ -35,6 +40,9 @@ public final class ClientSetup {
         container.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
         modBus.addListener(ClientSetup::registerRenderers);
         modBus.addListener(ExtraModels::register);
+        modBus.addListener(AddPackFindersEvent.class, event -> event.addPackFinders(
+                LegendGear.id("resourcepacks/legacy"), PackType.CLIENT_RESOURCES,
+                Component.translatable("pack.legendgear.legacy"), PackSource.BUILT_IN, false, Pack.Position.TOP));
         modBus.addListener(EntityRenderersEvent.RegisterLayerDefinitions.class,
                 event -> event.registerLayerDefinition(WornModels.LAYER, WornModels::createLayer));
         modBus.addListener(EntityRenderersEvent.AddLayers.class, ClientSetup::addWornLayers);

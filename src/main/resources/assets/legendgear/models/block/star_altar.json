@@ -1,12 +1,45 @@
 {
   "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
   "textures": {
-    "side": "legendgear:block/star_altar_side",
-    "top": "legendgear:block/star_altar_top",
-    "bottom": "minecraft:block/obsidian",
+    "base": "minecraft:block/obsidian",
+    "side": "legendgear:block/star_altar_side_overlay",
+    "top": "legendgear:block/star_altar_top_overlay",
     "particle": "minecraft:block/obsidian"
   },
   "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
     {
       "from": [
         0,
@@ -33,9 +66,6 @@
         },
         "up": {
           "texture": "#top"
-        },
-        "down": {
-          "texture": "#bottom"
         }
       }
     }

@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "legendgear:block/cube_overlay",
   "textures": {
-    "all": "legendgear:block/azurite_ore"
+    "base": "minecraft:block/stone",
+    "overlay": "legendgear:block/azurite_ore_overlay"
   }
 }

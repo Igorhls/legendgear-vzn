@@ -19,6 +19,13 @@ Changes in each version are listed in [CHANGELOG.md](CHANGELOG.md).
 
 In creative mode, use stardust on a block to call down a star.
 
+## Art
+
+![Blocks with the new art](docs/new-art.png)
+
+Items, blocks and worn gear are painted in the style of current Minecraft. To go back to the original look, turn on
+**LegendGear Legacy Art** in Options > Resource Packs. It comes with the mod.
+
 ## Sanctums
 
 ![Ruin above a sanctum](docs/sanctum-ruin.png)
@@ -127,9 +134,9 @@ where the hookshot latches and where shrubs grow (tags in `data/legendgear/tags`
 4. ~~Gear wheel and a quiver for several kinds of arrow~~
 5. ~~Heart containers and stamina vessels~~
 6. ~~Gliding and hot air currents~~
-7. Tune the balance through play
-8. An identity of its own: new textures and items
-9. Move to 26.1.2
+7. ~~New art, with the original kept as a resource pack~~
+8. Move to 26.1.2
+9. New features
 
 ## License
 

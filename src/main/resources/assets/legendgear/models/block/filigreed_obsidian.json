@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "legendgear:block/cube_overlay",
   "textures": {
-    "all": "legendgear:block/filigreed_obsidian"
+    "base": "minecraft:block/obsidian",
+    "overlay": "legendgear:block/filigreed_obsidian_overlay"
   }
 }

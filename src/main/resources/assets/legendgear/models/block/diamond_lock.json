@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "legendgear:block/cube_overlay",
   "textures": {
-    "all": "legendgear:block/diamond_lock"
+    "base": "minecraft:block/oak_planks",
+    "overlay": "legendgear:block/diamond_lock_overlay"
   }
 }

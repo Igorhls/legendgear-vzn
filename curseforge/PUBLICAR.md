@@ -17,8 +17,8 @@
 
 | Campo | O que colocar |
 | --- | --- |
-| Arquivo | `build/libs/legendgear-0.7.3.jar` |
-| Release type | Beta |
+| Arquivo | `build/libs/legendgear-1.0.0.jar` |
+| Release type | Release |
 | Game version | 1.21.1, NeoForge, Java 21, Client e Server |
 | Changelog | O texto de `changelog.md` |
 | Relações (Optional Dependency) | Curios API, JEI, Jade, TerraBlender |
@@ -27,6 +27,7 @@
 
 | Arquivo | Título |
 | --- | --- |
+| `new-art.png` | New art |
 | `star-field.png` | Star Field biome |
 | `sanctum-ruin.png` | Sanctum ruin |
 | `glide.png` | Gliding on Icarus wings |

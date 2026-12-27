@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.0.0 for Minecraft 1.21.1 (NeoForge)
+
+The first full release.
+
+- **New art:** every item, block and piece of worn gear was repainted in the style of current Minecraft, with stronger shading and colored outlines.
+- **Legacy art:** the original look is still included. Turn on *LegendGear Legacy Art* in Options > Resource Packs.
+- Chained blocks, locks, azurite ore, starry sand, filigreed obsidian and the star altar now use the game's own planks, stone, sand and obsidian, so they match your resource pack.
+- Staves are smaller in first person and no longer leave the screen.
+
+### Em português
+
+A primeira versão completa.
+
+- **Arte nova:** todos os itens, blocos e equipamentos do corpo foram repintados no estilo do Minecraft atual, com sombras mais fortes e contornos coloridos.
+- **Arte legada:** o visual original continua incluído. Ative *Arte Legada do LegendGear* em Opções > Pacotes de Recursos.
+- Blocos acorrentados, cadeados, minério de azurita, areia estelar, obsidiana filigranada e altar estelar agora usam a madeira, a pedra, a areia e a obsidiana do próprio jogo e combinam com o seu pacote de texturas.
+- Os cajados ficaram menores em primeira pessoa e não saem mais da tela.
+
 ## 0.7.3 for Minecraft 1.21.1 (NeoForge)
 
 - Fixed: the Hobbled effect, from caltrops and ice magic, had no icon.

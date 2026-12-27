@@ -1,10 +1,14 @@
-**First public release, for Minecraft 1.21.1 (NeoForge).**
+**The first full release, for Minecraft 1.21.1 (NeoForge).**
 
-- Most of LegendGear and LegendGear 2, ported to modern Minecraft
-- New: sanctums with keys, puzzles and a guardian
-- New: Star Field biome (needs TerraBlender)
-- New: gear wheel and a quiver for up to 8 kinds of arrow
-- New: heart containers, stamina vessels and gliding on Icarus wings
-- Optional support for Curios, JEI, Jade and TerraBlender
+- **New art:** every item, block and piece of worn gear was repainted in the style of current Minecraft
+- **Legacy art:** the original look is included. Turn on *LegendGear Legacy Art* in Options > Resource Packs
+- Locks, chained blocks, azurite ore, starry sand, filigreed obsidian and the star altar now match your resource pack
+- Staves are smaller in first person and no longer leave the screen
 
-This is a beta: balance may still change. It was tested in single player, on a local network and on a dedicated server. Please [report problems](https://github.com/Igorhls/legendgear-vzn/issues) with your log.
+Fixed since the first beta:
+
+- Swords no longer stay visible on a pedestal after you take them
+- The Hobbled effect has an icon
+- The magic mirror is animated while in use
+
+Please [report problems](https://github.com/Igorhls/legendgear-vzn/issues) with your log.

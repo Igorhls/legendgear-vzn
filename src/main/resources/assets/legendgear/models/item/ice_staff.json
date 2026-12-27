@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:item/handheld",
+  "parent": "legendgear:item/staff",
   "textures": {
     "layer0": "legendgear:item/ice_staff"
   }

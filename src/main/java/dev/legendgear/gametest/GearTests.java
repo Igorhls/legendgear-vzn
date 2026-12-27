@@ -325,11 +325,12 @@ public final class GearTests {
     /** Without its animation file, a strip of frames is squashed into a single picture. */
     @GameTest(template = FLOOR)
     public static void frameStripsAreAnimated(GameTestHelper helper) throws java.io.IOException {
-        var textures = net.neoforged.fml.ModList.get().getModFileById("legendgear").getFile()
-                .findResource("assets", "legendgear", "textures");
+        var mod = net.neoforged.fml.ModList.get().getModFileById("legendgear").getFile();
         int strips = 0;
-        for (String folder : List.of("block", "item")) {
-            try (var files = java.nio.file.Files.list(textures.resolve(folder))) {
+        for (String folder : List.of("assets/legendgear/textures/block", "assets/legendgear/textures/item",
+                "resourcepacks/legacy/assets/legendgear/textures/block",
+                "resourcepacks/legacy/assets/legendgear/textures/item")) {
+            try (var files = java.nio.file.Files.list(mod.findResource(folder.split("/")))) {
                 for (var file : files.filter(path -> path.toString().endsWith(".png")).toList()) {
                     try (var in = java.nio.file.Files.newInputStream(file)) {
                         var image = javax.imageio.ImageIO.read(in);

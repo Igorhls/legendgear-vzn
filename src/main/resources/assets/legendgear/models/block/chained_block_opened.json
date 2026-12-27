@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "legendgear:block/chained_block_opened"
+    "all": "minecraft:block/oak_planks"
   }
 }
