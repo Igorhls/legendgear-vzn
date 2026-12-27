@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "x": {
+      "item": "legendgear:starglass"
+    }
+  },
+  "pattern": [
+    " x ",
+    "x x",
+    " x "
+  ],
+  "result": {
+    "id": "legendgear:empty_orb",
+    "count": 8
+  }
+}

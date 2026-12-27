@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "s": {
+      "item": "minecraft:stone"
+    }
+  },
+  "pattern": [
+    " s ",
+    "sss"
+  ],
+  "result": {
+    "id": "legendgear:sword_pedestal",
+    "count": 1
+  }
+}

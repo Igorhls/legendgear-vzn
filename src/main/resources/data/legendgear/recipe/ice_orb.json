@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendgear:empty_orb"
+    },
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "legendgear:infused_star_piece"
+    },
+    {
+      "item": "minecraft:snow_block"
+    }
+  ],
+  "result": {
+    "id": "legendgear:ice_orb",
+    "count": 1
+  }
+}

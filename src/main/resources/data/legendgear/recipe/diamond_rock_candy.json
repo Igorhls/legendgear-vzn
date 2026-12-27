@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendgear:sugar_cube"
+    },
+    {
+      "item": "legendgear:sugar_cube"
+    },
+    {
+      "item": "legendgear:sugar_cube"
+    },
+    {
+      "item": "legendgear:sugar_cube"
+    },
+    {
+      "item": "legendgear:sugar_cube"
+    },
+    {
+      "item": "legendgear:sugar_cube"
+    },
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "result": {
+    "id": "legendgear:diamond_rock_candy",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "e": {
+      "tag": "c:ender_pearls"
+    },
+    "g": {
+      "tag": "c:ingots/gold"
+    },
+    "d": {
+      "tag": "c:gems/diamond"
+    }
+  },
+  "pattern": [
+    "ege",
+    "gdg",
+    "ege"
+  ],
+  "result": {
+    "id": "legendgear:magic_mirror",
+    "count": 1
+  }
+}

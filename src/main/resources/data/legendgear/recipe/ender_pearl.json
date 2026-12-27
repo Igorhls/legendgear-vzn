@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "legendgear:empty_orb"
+    }
+  ],
+  "result": {
+    "id": "minecraft:ender_pearl",
+    "count": 1
+  }
+}

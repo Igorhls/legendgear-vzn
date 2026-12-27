@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "s": {
+      "item": "minecraft:stick"
+    },
+    "w": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    " ws",
+    "w s",
+    " ws"
+  ],
+  "result": {
+    "id": "legendgear:bad_bow",
+    "count": 1
+  }
+}

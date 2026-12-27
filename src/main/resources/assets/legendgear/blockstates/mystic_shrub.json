@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "stage=normal": {
+      "model": "legendgear:block/mystic_shrub"
+    },
+    "stage=charged": {
+      "model": "legendgear:block/mystic_shrub_charged"
+    },
+    "stage=cut": {
+      "model": "legendgear:block/mystic_shrub_cut"
+    }
+  }
+}

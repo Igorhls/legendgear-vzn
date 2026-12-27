@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "ripe=true": {
+      "model": "legendgear:block/bomb_flower"
+    },
+    "ripe=false": {
+      "model": "legendgear:block/bomb_flower_bare"
+    }
+  }
+}

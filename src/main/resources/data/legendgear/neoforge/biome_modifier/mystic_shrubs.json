@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#legendgear:has_mystic_shrubs",
+  "features": "legendgear:mystic_shrubs",
+  "step": "vegetal_decoration"
+}

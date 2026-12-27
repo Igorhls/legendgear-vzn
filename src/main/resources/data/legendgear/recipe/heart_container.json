@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendgear:sanctum_light"
+    },
+    {
+      "item": "legendgear:star_piece"
+    },
+    {
+      "item": "minecraft:glistering_melon_slice"
+    }
+  ],
+  "result": {
+    "id": "legendgear:heart_container",
+    "count": 1
+  }
+}

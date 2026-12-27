@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "o": {
+      "item": "legendgear:twinkle_orb"
+    },
+    "s": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "  o",
+    " s ",
+    "s  "
+  ],
+  "result": {
+    "id": "legendgear:twinkle_staff",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendgear:empty_orb"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    },
+    {
+      "item": "legendgear:dimensional_catalyst"
+    }
+  ],
+  "result": {
+    "id": "legendgear:water_orb",
+    "count": 1
+  }
+}

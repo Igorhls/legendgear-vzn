@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendgear:emerald_piece"
+    },
+    {
+      "item": "legendgear:emerald_piece"
+    },
+    {
+      "item": "legendgear:emerald_piece"
+    },
+    {
+      "item": "legendgear:emerald_piece"
+    },
+    {
+      "item": "legendgear:emerald_piece"
+    },
+    {
+      "item": "legendgear:emerald_piece"
+    },
+    {
+      "item": "legendgear:emerald_piece"
+    },
+    {
+      "item": "legendgear:emerald_piece"
+    }
+  ],
+  "result": {
+    "id": "minecraft:emerald",
+    "count": 1
+  }
+}

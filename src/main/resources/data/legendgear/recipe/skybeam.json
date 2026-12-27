@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "o": {
+      "item": "minecraft:obsidian"
+    },
+    "s": {
+      "item": "legendgear:starstone"
+    }
+  },
+  "pattern": [
+    "ooo",
+    "oso",
+    "ooo"
+  ],
+  "result": {
+    "id": "legendgear:skybeam",
+    "count": 1
+  }
+}

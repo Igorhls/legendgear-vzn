@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "legendgear:starsteel_dust"
+  },
+  "result": {
+    "id": "legendgear:starsteel_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

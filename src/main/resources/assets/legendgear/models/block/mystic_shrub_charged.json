@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "legendgear:block/mystic_shrub_charged"
+  },
+  "render_type": "minecraft:cutout"
+}

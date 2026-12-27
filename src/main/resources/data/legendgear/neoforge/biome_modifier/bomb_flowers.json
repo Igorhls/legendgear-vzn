@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#legendgear:has_bomb_flowers",
+  "features": "legendgear:bomb_flowers",
+  "step": "vegetal_decoration"
+}

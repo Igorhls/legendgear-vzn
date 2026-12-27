@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "s": {
+      "item": "legendgear:infused_star_piece"
+    },
+    "f": {
+      "item": "legendgear:filigreed_obsidian"
+    }
+  },
+  "pattern": [
+    "s s",
+    "fff",
+    "fff"
+  ],
+  "result": {
+    "id": "legendgear:star_altar",
+    "count": 1
+  }
+}

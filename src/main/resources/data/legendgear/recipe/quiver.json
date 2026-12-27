@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "legendgear:quiver_enabled"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "l": {
+      "tag": "c:leathers"
+    },
+    "a": {
+      "item": "minecraft:arrow"
+    }
+  },
+  "pattern": [
+    "l l",
+    "lal",
+    " l "
+  ],
+  "result": {
+    "id": "legendgear:quiver",
+    "count": 1,
+    "components": {
+      "legendgear:stored_count": 1
+    }
+  }
+}

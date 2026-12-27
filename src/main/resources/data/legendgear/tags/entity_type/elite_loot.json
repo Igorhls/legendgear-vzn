@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:enderman",
+    "minecraft:blaze",
+    "minecraft:ghast",
+    "minecraft:zombified_piglin",
+    "minecraft:wither_skeleton"
+  ]
+}

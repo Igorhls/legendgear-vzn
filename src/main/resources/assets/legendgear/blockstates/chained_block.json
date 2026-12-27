@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "opened=false": {
+      "model": "legendgear:block/chained_block"
+    },
+    "opened=true": {
+      "model": "legendgear:block/chained_block_opened"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "t": {
+      "item": "minecraft:ghast_tear"
+    },
+    "p": {
+      "item": "minecraft:blaze_powder"
+    },
+    "f": {
+      "tag": "c:feathers"
+    }
+  },
+  "pattern": [
+    "tpt",
+    "pfp",
+    "tpt"
+  ],
+  "result": {
+    "id": "legendgear:phoenix_feather",
+    "count": 1
+  }
+}

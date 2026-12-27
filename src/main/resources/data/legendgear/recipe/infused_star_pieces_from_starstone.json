@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendgear:infused_starstone"
+    }
+  ],
+  "result": {
+    "id": "legendgear:infused_star_piece",
+    "count": 9
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "legendgear:block/sword_pedestal"
+    },
+    "axis=x": {
+      "model": "legendgear:block/sword_pedestal",
+      "y": 90
+    }
+  }
+}

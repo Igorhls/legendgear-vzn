@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "o": {
+      "item": "legendgear:fire_orb"
+    },
+    "s": {
+      "item": "legendgear:starsteel_ingot"
+    }
+  },
+  "pattern": [
+    "  o",
+    " s ",
+    "s  "
+  ],
+  "result": {
+    "id": "legendgear:fire_staff",
+    "count": 1
+  }
+}

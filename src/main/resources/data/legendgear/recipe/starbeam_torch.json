@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "g": {
+      "item": "legendgear:stardust"
+    },
+    "d": {
+      "tag": "c:gems/diamond"
+    },
+    "i": {
+      "tag": "c:ingots/gold"
+    }
+  },
+  "pattern": [
+    " g ",
+    "gdg",
+    " i "
+  ],
+  "result": {
+    "id": "legendgear:starbeam_torch",
+    "count": 8
+  }
+}

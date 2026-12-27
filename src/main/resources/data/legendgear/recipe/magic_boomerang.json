@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "g": {
+      "tag": "c:ingots/gold"
+    },
+    "d": {
+      "tag": "c:gems/diamond"
+    }
+  },
+  "pattern": [
+    "dgg",
+    "g  ",
+    "g  "
+  ],
+  "result": {
+    "id": "legendgear:magic_boomerang",
+    "count": 1
+  }
+}

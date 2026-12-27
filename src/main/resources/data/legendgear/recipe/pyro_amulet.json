@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "g": {
+      "tag": "c:ingots/gold"
+    },
+    "m": {
+      "item": "legendgear:fire_medallion"
+    }
+  },
+  "pattern": [
+    " g ",
+    "g g",
+    " m "
+  ],
+  "result": {
+    "id": "legendgear:pyro_amulet",
+    "count": 1
+  }
+}

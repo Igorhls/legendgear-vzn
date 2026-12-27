@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendgear:dimensional_catalyst"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "legendgear:infused_stardust"
+    }
+  ],
+  "result": {
+    "id": "legendgear:starsteel_ingot",
+    "count": 1
+  }
+}

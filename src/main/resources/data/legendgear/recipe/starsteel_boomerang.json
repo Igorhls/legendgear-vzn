@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "g": {
+      "item": "legendgear:starglass"
+    },
+    "s": {
+      "item": "legendgear:starsteel_ingot"
+    }
+  },
+  "pattern": [
+    "gss",
+    "s  ",
+    "s  "
+  ],
+  "result": {
+    "id": "legendgear:starsteel_boomerang",
+    "count": 1
+  }
+}

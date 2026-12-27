@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "x": {
+      "item": "legendgear:starglass"
+    },
+    "s": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "x",
+    "x",
+    "s"
+  ],
+  "result": {
+    "id": "legendgear:starglass_sword",
+    "count": 1
+  }
+}

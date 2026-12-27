@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "legendgear:block/wall_starbeam_torch"
+    },
+    "facing=south": {
+      "model": "legendgear:block/wall_starbeam_torch",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "legendgear:block/wall_starbeam_torch",
+      "y": 180
+    },
+    "facing=north": {
+      "model": "legendgear:block/wall_starbeam_torch",
+      "y": 270
+    }
+  }
+}

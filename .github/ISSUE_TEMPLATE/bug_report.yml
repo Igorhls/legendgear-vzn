@@ -1,0 +1,37 @@
+name: Bug report / Relatar problema
+description: Something is broken / Algo não funciona
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: Say what you did and what you expected. / Diga o que você fez e o que esperava.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod and NeoForge version / Versão do mod e do NeoForge
+      placeholder: 0.7.0, NeoForge 21.1.268
+    validations:
+      required: true
+  - type: dropdown
+    id: side
+    attributes:
+      label: Where? / Onde?
+      options:
+        - Single player / Um jogador
+        - Local network / Rede local
+        - Dedicated server / Servidor dedicado
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report / Log ou relatório de erro
+      description: Attach logs/latest.log or a file from crash-reports. / Anexe logs/latest.log ou um arquivo de crash-reports.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods / Outros mods

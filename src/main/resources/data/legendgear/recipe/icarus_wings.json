@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "f": {
+      "tag": "c:feathers"
+    },
+    "d": {
+      "item": "legendgear:infused_stardust"
+    },
+    "c": {
+      "item": "minecraft:leather_chestplate"
+    }
+  },
+  "pattern": [
+    "fdf",
+    "fcf",
+    "f f"
+  ],
+  "result": {
+    "id": "legendgear:icarus_wings",
+    "count": 1
+  }
+}

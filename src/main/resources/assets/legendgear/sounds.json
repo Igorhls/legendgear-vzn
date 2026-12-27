@@ -1,0 +1,203 @@
+{
+  "emerald_small": {
+    "subtitle": "subtitles.legendgear.emerald_small",
+    "sounds": [
+      "legendgear:emerald_small"
+    ]
+  },
+  "emerald_medium": {
+    "subtitle": "subtitles.legendgear.emerald_medium",
+    "sounds": [
+      "legendgear:emerald_medium"
+    ]
+  },
+  "emerald_large": {
+    "subtitle": "subtitles.legendgear.emerald_large",
+    "sounds": [
+      "legendgear:emerald_large"
+    ]
+  },
+  "heart": {
+    "subtitle": "subtitles.legendgear.heart",
+    "sounds": [
+      "legendgear:heart"
+    ]
+  },
+  "star_fall": {
+    "subtitle": "subtitles.legendgear.star_fall",
+    "sounds": [
+      "legendgear:star_fall"
+    ]
+  },
+  "star_twinkle": {
+    "subtitle": "subtitles.legendgear.star_twinkle",
+    "sounds": [
+      "legendgear:star_twinkle"
+    ]
+  },
+  "star_caught": {
+    "subtitle": "subtitles.legendgear.star_caught",
+    "sounds": [
+      "legendgear:star_caught"
+    ]
+  },
+  "infuse_start": {
+    "subtitle": "subtitles.legendgear.infuse_start",
+    "sounds": [
+      "legendgear:infuse_start"
+    ]
+  },
+  "infuse_finish": {
+    "subtitle": "subtitles.legendgear.infuse_finish",
+    "sounds": [
+      "legendgear:infuse_finish"
+    ]
+  },
+  "boomerang": {
+    "subtitle": "subtitles.legendgear.boomerang",
+    "sounds": [
+      "legendgear:boomerang"
+    ]
+  },
+  "medallion_charging": {
+    "subtitle": "subtitles.legendgear.medallion_charging",
+    "sounds": [
+      "legendgear:medallion_charging"
+    ]
+  },
+  "medallion_charged": {
+    "subtitle": "subtitles.legendgear.medallion_charged",
+    "sounds": [
+      "legendgear:medallion_charged"
+    ]
+  },
+  "mirror": {
+    "subtitle": "subtitles.legendgear.mirror",
+    "sounds": [
+      "legendgear:mirror"
+    ]
+  },
+  "sprinkle": {
+    "subtitle": "subtitles.legendgear.sprinkle",
+    "sounds": [
+      "legendgear:sprinkle"
+    ]
+  },
+  "transform": {
+    "subtitle": "subtitles.legendgear.transform",
+    "sounds": [
+      "legendgear:transform"
+    ]
+  },
+  "sword_take": {
+    "subtitle": "subtitles.legendgear.sword_take",
+    "sounds": [
+      "legendgear:sword_take"
+    ]
+  },
+  "sword_place": {
+    "subtitle": "subtitles.legendgear.sword_place",
+    "sounds": [
+      "legendgear:sword_place"
+    ]
+  },
+  "unchain": {
+    "subtitle": "subtitles.legendgear.unchain",
+    "sounds": [
+      "legendgear:unchain"
+    ]
+  },
+  "lift": {
+    "subtitle": "subtitles.legendgear.lift",
+    "sounds": [
+      "legendgear:lift"
+    ]
+  },
+  "throw": {
+    "subtitle": "subtitles.legendgear.throw",
+    "sounds": [
+      "legendgear:throw"
+    ]
+  },
+  "repel": {
+    "subtitle": "subtitles.legendgear.repel",
+    "sounds": [
+      "legendgear:repel"
+    ]
+  },
+  "whirlwind": {
+    "subtitle": "subtitles.legendgear.whirlwind",
+    "sounds": [
+      "legendgear:whirlwind"
+    ]
+  },
+  "fire_build": {
+    "subtitle": "subtitles.legendgear.fire_build",
+    "sounds": [
+      "legendgear:fire_build"
+    ]
+  },
+  "flute_attack": {
+    "subtitle": "subtitles.legendgear.flute_attack",
+    "sounds": [
+      "legendgear:flute_attack"
+    ]
+  },
+  "flute_sustain": {
+    "subtitle": "subtitles.legendgear.flute_sustain",
+    "sounds": [
+      "legendgear:flute_sustain"
+    ]
+  },
+  "grind": {
+    "subtitle": "subtitles.legendgear.grind",
+    "sounds": [
+      "legendgear:grind"
+    ]
+  },
+  "speed_boost": {
+    "subtitle": "subtitles.legendgear.speed_boost",
+    "sounds": [
+      "legendgear:speed_boost"
+    ]
+  },
+  "spell_charge": {
+    "subtitle": "subtitles.legendgear.spell_charge",
+    "sounds": [
+      "legendgear:spell_charge"
+    ]
+  },
+  "spell_crit": {
+    "subtitle": "subtitles.legendgear.spell_crit",
+    "sounds": [
+      "legendgear:spell_crit"
+    ]
+  },
+  "spell_twinkle": {
+    "subtitle": "subtitles.legendgear.spell_twinkle",
+    "sounds": [
+      "legendgear:spell_twinkle"
+    ]
+  },
+  "starglass_crit": {
+    "subtitle": "subtitles.legendgear.starglass_crit",
+    "sounds": [
+      "legendgear:starglass_crit"
+    ]
+  },
+  "caltrops_land": {
+    "subtitle": "subtitles.legendgear.caltrops_land",
+    "sounds": [
+      "legendgear:caltrops_land_1",
+      "legendgear:caltrops_land_2",
+      "legendgear:caltrops_land_3"
+    ]
+  },
+  "caltrops_tap": {
+    "subtitle": "subtitles.legendgear.caltrops_tap",
+    "sounds": [
+      "legendgear:caltrops_tap_1",
+      "legendgear:caltrops_tap_2"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "g": {
+      "tag": "c:nuggets/gold"
+    },
+    "b": {
+      "item": "minecraft:brick"
+    },
+    "x": {
+      "item": "minecraft:arrow"
+    }
+  },
+  "pattern": [
+    "gbg",
+    "bxb",
+    "gbg"
+  ],
+  "result": {
+    "id": "legendgear:wind_medallion",
+    "count": 1,
+    "components": {
+      "minecraft:damage": 50
+    }
+  }
+}

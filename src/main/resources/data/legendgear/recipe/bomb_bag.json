@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "l": {
+      "tag": "c:leathers"
+    },
+    "b": {
+      "item": "legendgear:bomb"
+    }
+  },
+  "pattern": [
+    "l l",
+    "lbl",
+    "lll"
+  ],
+  "result": {
+    "id": "legendgear:bomb_bag",
+    "count": 1,
+    "components": {
+      "legendgear:stored_count": 1
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendgear:sanctum_light"
+    },
+    {
+      "item": "legendgear:star_piece"
+    },
+    {
+      "item": "minecraft:golden_carrot"
+    }
+  ],
+  "result": {
+    "id": "legendgear:stamina_vessel",
+    "count": 1
+  }
+}

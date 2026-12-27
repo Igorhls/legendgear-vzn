@@ -1,0 +1,19 @@
+{
+  "values": [
+    "#minecraft:logs",
+    "#minecraft:planks",
+    "#minecraft:wooden_slabs",
+    "#minecraft:wooden_stairs",
+    "#minecraft:wooden_fences",
+    "#minecraft:wooden_doors",
+    "#minecraft:wooden_trapdoors",
+    "#minecraft:fence_gates",
+    "#c:chests/wooden",
+    "#c:barrels/wooden",
+    "#c:bookshelves",
+    "minecraft:crafting_table",
+    "minecraft:note_block",
+    "minecraft:jukebox",
+    "minecraft:target"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "o": {
+      "item": "legendgear:zap_orb"
+    },
+    "s": {
+      "item": "legendgear:starsteel_ingot"
+    }
+  },
+  "pattern": [
+    "  o",
+    " s ",
+    "s  "
+  ],
+  "result": {
+    "id": "legendgear:zap_staff",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendgear:emerald_piece"
+    }
+  ],
+  "result": {
+    "id": "legendgear:emerald_shard",
+    "count": 8
+  }
+}
