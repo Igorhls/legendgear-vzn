@@ -184,9 +184,16 @@ public final class GearEvents {
     @SubscribeEvent
     static void onPlayerTick(PlayerTickEvent.Pre event) {
         Player player = event.getEntity();
-        if (!player.onGround() && !player.getAbilities().flying && !player.isInWater() && !player.isFallFlying()
-                && player.getDeltaMovement().y < 0 && !findWings(player).isEmpty()) {
+        if (player.onGround() || player.getAbilities().flying || player.isInWater() || player.isFallFlying()
+                || findWings(player).isEmpty()) {
+            return;
+        }
+        if (player.getDeltaMovement().y < 0) {
             player.setDeltaMovement(player.getDeltaMovement().add(0, GLIDE, 0));
+        }
+        if (player instanceof ServerPlayer flyer && flyer.connection != null) {
+            // Without this, a server that forbids flight kicks anyone who stays in the air for 4 seconds.
+            flyer.connection.aboveGroundTickCount = 0;
         }
     }
 

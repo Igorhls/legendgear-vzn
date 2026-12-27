@@ -22,6 +22,8 @@ No criativo, use a poeira estelar em um bloco para chamar uma estrela.
 
 ## Santuários
 
+![Ruína de um santuário](docs/sanctum-ruin.png)
+
 Masmorras subterrâneas. Na superfície há uma ruína com um feixe de luz que se vê de longe; a escada desce até o salão.
 
 | Sala | O que fazer | O que rende |
@@ -39,6 +41,8 @@ Para achar uma: `/locate structure legendgear:sanctum`. A raridade fica em `data
 e os tesouros em `data/legendgear/loot_table/sanctum`; um datapack pode trocar os dois.
 
 ## Campo Estelar
+
+![Campo Estelar](docs/star-field.png)
 
 Bioma de campos verde-azulados com crateras, areia estrelada e muitos arbustos místicos. À noite, as estrelas caem cerca de três
 vezes mais rápido. Ele toma o lugar de parte das planícies e **precisa do TerraBlender** para nascer.

@@ -112,7 +112,7 @@ final class ClientEvents {
         }
         boolean lifted = updraftPause == 0 && Gliding.isInUpdraft(player.level(), player.blockPosition());
         if (wasLifted && !lifted) {
-            // Sinking for a moment gives a gentle bob, and dedicated servers kick players who float without sinking.
+            // Sinking for a moment gives a gentle bob.
             updraftPause = UPDRAFT_PAUSE;
         }
         wasLifted = lifted;

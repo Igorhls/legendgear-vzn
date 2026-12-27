@@ -8,12 +8,15 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.CampfireBlock;
+import net.neoforged.neoforge.common.util.FakePlayerFactory;
+import net.neoforged.neoforge.event.EventHooks;
 import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
@@ -59,6 +62,22 @@ public final class GlideTests {
         helper.assertFalse(Gliding.isInUpdraft(level, fire.above(3)), "an unlit campfire");
         level.setBlockAndUpdate(fire, Blocks.AIR.defaultBlockState());
         level.setBlockAndUpdate(fire.below(), Blocks.AIR.defaultBlockState());
+        helper.succeed();
+    }
+
+    /** Servers that forbid flight kick players who stay in the air too long. */
+    @GameTest(template = FLOOR)
+    public static void serversDoNotKickWingedPlayers(GameTestHelper helper) {
+        ServerPlayer player = FakePlayerFactory.getMinecraft(helper.getLevel());
+        player.getAbilities().flying = false;
+        player.setOnGround(false);
+        player.connection.aboveGroundTickCount = 50;
+        EventHooks.firePlayerTickPre(player);
+        helper.assertValueEqual(player.connection.aboveGroundTickCount, 50, "time in the air without wings");
+        player.setItemSlot(EquipmentSlot.CHEST, ModItems.ICARUS_WINGS.toStack());
+        EventHooks.firePlayerTickPre(player);
+        helper.assertValueEqual(player.connection.aboveGroundTickCount, 0, "time in the air with wings");
+        player.setItemSlot(EquipmentSlot.CHEST, ItemStack.EMPTY);
         helper.succeed();
     }
 

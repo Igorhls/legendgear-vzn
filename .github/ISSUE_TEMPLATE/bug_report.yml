@@ -13,7 +13,7 @@ body:
     id: version
     attributes:
       label: Mod and NeoForge version / Versão do mod e do NeoForge
-      placeholder: 0.7.0, NeoForge 21.1.268
+      placeholder: 0.7.1, NeoForge 21.1.268
     validations:
       required: true
   - type: dropdown

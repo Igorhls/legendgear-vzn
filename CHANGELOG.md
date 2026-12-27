@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.1 for Minecraft 1.21.1 (NeoForge)
+
+- Fixed: dedicated servers kicked players with "Flying is not enabled on this server" after about 4 seconds in the air with Icarus wings.
+- Tested on a dedicated server, with and without the optional mods.
+
+### Em português
+
+- Corrigido: servidores dedicados expulsavam o jogador com "Flying is not enabled on this server" depois de uns 4 segundos no ar com as asas de Ícaro.
+- Testado em servidor dedicado, com e sem os mods opcionais.
+
 ## 0.7.0 for Minecraft 1.21.1 (NeoForge)
 
 - **Gliding:** hold the jump key in midair to sail on Icarus wings. It uses up stamina: about 10 seconds with one wheel, 30 with three. Fall damage does not build up while gliding.

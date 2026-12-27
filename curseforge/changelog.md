@@ -7,4 +7,4 @@
 - New: heart containers, stamina vessels and gliding on Icarus wings
 - Optional support for Curios, JEI, Jade and TerraBlender
 
-This is a beta: balance may still change. It was tested in single player and on a local network, not yet on a dedicated server. Please [report problems](https://github.com/Igorhls/legendgear-vzn/issues) with your log.
+This is a beta: balance may still change. It was tested in single player, on a local network and on a dedicated server. Please [report problems](https://github.com/Igorhls/legendgear-vzn/issues) with your log.

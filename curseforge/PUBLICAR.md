@@ -17,7 +17,7 @@
 
 | Campo | O que colocar |
 | --- | --- |
-| Arquivo | `build/libs/legendgear-0.7.0.jar` |
+| Arquivo | `build/libs/legendgear-0.7.1.jar` |
 | Release type | Beta |
 | Game version | 1.21.1, NeoForge, Java 21, Client e Server |
 | Changelog | O texto de `changelog.md` |
@@ -28,8 +28,11 @@
 | Arquivo | Título |
 | --- | --- |
 | `star-field.png` | Star Field biome |
+| `sanctum-ruin.png` | Sanctum ruin |
 | `glide.png` | Gliding on Icarus wings |
 | `gear-wheel.png` | Gear wheel |
 | `worn-gear.png` | Worn gear with Curios |
+| `quiver.png` | Quiver |
 | `sanctum-guardian.png` | Sanctum Guardian |
+| `sanctum-chasm.png` | Hookshot chasm |
 | `falling-star.png` | Falling star |
