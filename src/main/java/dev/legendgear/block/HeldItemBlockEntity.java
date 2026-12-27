@@ -87,6 +87,10 @@ public class HeldItemBlockEntity extends BlockEntity {
         // Clients would only learn what the jar is going to hold.
         tag.remove("loot_table");
         tag.remove("loot_seed");
+        // Clients ignore an empty tag, and would keep showing an item that was taken.
+        if (!tag.contains("item")) {
+            tag.put("item", new CompoundTag());
+        }
         return tag;
     }
 

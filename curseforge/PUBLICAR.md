@@ -17,7 +17,7 @@
 
 | Campo | O que colocar |
 | --- | --- |
-| Arquivo | `build/libs/legendgear-0.7.1.jar` |
+| Arquivo | `build/libs/legendgear-0.7.2.jar` |
 | Release type | Beta |
 | Game version | 1.21.1, NeoForge, Java 21, Client e Server |
 | Changelog | O texto de `changelog.md` |

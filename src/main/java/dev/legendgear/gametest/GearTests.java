@@ -297,6 +297,23 @@ public final class GearTests {
     }
 
     @GameTest(template = FLOOR)
+    public static void clientsSeeTheSwordLeaveThePedestal(GameTestHelper helper) {
+        helper.setBlock(CENTER, ModBlocks.SWORD_PEDESTAL.get());
+        HeldItemBlockEntity pedestal = helper.getBlockEntity(CENTER);
+        HeldItemBlockEntity client = new HeldItemBlockEntity(pedestal.getBlockPos(), pedestal.getBlockState());
+        var registries = helper.getLevel().registryAccess();
+        Player player = helper.makeMockPlayer(GameType.SURVIVAL);
+        player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.IRON_SWORD));
+        helper.useBlock(CENTER, player);
+        client.onDataPacket(null, pedestal.getUpdatePacket(), registries);
+        helper.assertTrue(client.getItem().is(Items.IRON_SWORD), "clients should see the sword");
+        helper.useBlock(CENTER, player);
+        client.onDataPacket(null, pedestal.getUpdatePacket(), registries);
+        helper.assertTrue(client.getItem().isEmpty(), "clients should see an empty pedestal");
+        helper.succeed();
+    }
+
+    @GameTest(template = FLOOR)
     public static void sugarCubeDissolvesInWater(GameTestHelper helper) {
         helper.setBlock(CENTER, ModBlocks.SUGAR_CUBE.get());
         helper.setBlock(CENTER.east(), Blocks.WATER);

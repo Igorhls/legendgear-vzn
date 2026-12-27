@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.2 for Minecraft 1.21.1 (NeoForge)
+
+- Fixed: a sword taken from a sword pedestal still appeared on it. It was only an image, so no sword was duplicated.
+
+### Em português
+
+- Corrigido: a espada retirada do pedestal continuava aparecendo nele. Era só a imagem, nenhuma espada era duplicada.
+
 ## 0.7.1 for Minecraft 1.21.1 (NeoForge)
 
 - Fixed: dedicated servers kicked players with "Flying is not enabled on this server" after about 4 seconds in the air with Icarus wings.

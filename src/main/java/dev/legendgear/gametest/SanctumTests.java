@@ -139,9 +139,10 @@ public final class SanctumTests {
         BlockPos pos = new BlockPos(4, 2, 4);
         helper.setBlock(pos, ModBlocks.CLAY_JAR.get());
         HeldItemBlockEntity jar = helper.getBlockEntity(pos);
-        jar.setLootTable(SanctumPiece.JAR, 7);
         var registries = helper.getLevel().registryAccess();
-        helper.assertTrue(jar.getUpdateTag(registries).isEmpty(), "clients should not learn about the prize");
+        var emptyJar = jar.getUpdateTag(registries);
+        jar.setLootTable(SanctumPiece.JAR, 7);
+        helper.assertTrue(jar.getUpdateTag(registries).equals(emptyJar), "clients should not learn about the prize");
         HeldItemBlockEntity copy = new HeldItemBlockEntity(jar.getBlockPos(), jar.getBlockState());
         copy.loadWithComponents(jar.saveWithoutMetadata(registries), registries);
         copy.setLevel(helper.getLevel());
